@@ -1,6 +1,4 @@
 # Environment & secrets
-.env
-.env.local
 .env.*.local
 *.pem
 *.key
@@ -42,7 +40,6 @@ htmlcov/
 
 # IDEs / editors
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -56,3 +53,5 @@ htmlcov/
 # OS
 Thumbs.db
 desktop.ini
+config.bat
+node_modules
